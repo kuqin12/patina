@@ -47,6 +47,7 @@
 
 pub(crate) mod supv_request;
 mod system;
+pub mod test_handler;
 
 pub(crate) use supv_request::unblock_memory::UnblockedMemoryTracker;
 
